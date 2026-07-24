@@ -5,7 +5,7 @@ on:
 
 jobs:
   initial_action_job:
-    runs-on: ubuntu-lataest
+    runs-on: ubuntu-latest
     steps:
       - name: Print HELLO
         run: echo "Hello"
