@@ -1,0 +1,13 @@
+name: Exemple of a Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  initial_action_job:
+    runs-ons: ubuntu-lataest
+    steps:
+      - name: Print HELLO
+        run: echo "Hello"
+      - name: Print BYE
+        run: echo "BYE"
